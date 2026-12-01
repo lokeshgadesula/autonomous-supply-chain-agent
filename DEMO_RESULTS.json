@@ -1,0 +1,31 @@
+{
+  "plan": {
+    "orders": [
+      {
+        "sku": "A",
+        "kind": "TO",
+        "quantity": 4,
+        "source": "warehouse",
+        "cost_cents": 0
+      },
+      {
+        "sku": "A",
+        "kind": "PO",
+        "quantity": 6,
+        "source": "S1",
+        "cost_cents": 1200
+      },
+      {
+        "sku": "B",
+        "kind": "PO",
+        "quantity": 5,
+        "source": "S2",
+        "cost_cents": 150000
+      }
+    ]
+  },
+  "digest": "21512bd4764de5e2fdd48a5771d781b578b0267dac846a18bced84945ce23ad1",
+  "source": "deterministic",
+  "cost_cents": 151200,
+  "status": "PENDING_APPROVAL"
+}
